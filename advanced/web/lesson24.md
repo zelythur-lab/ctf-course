@@ -45,7 +45,7 @@ W111-W123 涵蓋了中階 Web 安全的主要主題：檔案上傳繞過、SQL �
 - CSRF：檢查狀態改變請求是否有 Token 與 SameSite Cookie。
 - CORS：檢查 `Access-Control-Allow-Origin`。
 - 原型污染：檢查物件合併輸入點（僅 `polluted: true` 標記）。
-- SSTI：數學運算 `{{7*7}}` 偵測（不讀取檔案）。
+- SSTI：數學運算 `{ {7*7} }` 偵測（不讀取檔案）。
 - NoSQL 注入：`$ne`、`$regex` 概念驗證（不 dump 資料）。
 - HTTP 走私：本地模擬前後端解析不一致（不對外部目標發送）。
 - 快取投毒：未鍵入標頭偵測（僅使用無害值，不擷取他人回應）。

@@ -141,7 +141,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <section aria-labelledby="hero-title" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
       <div class="lg:col-span-7 bg-surface border border-outline-variant rounded-xl p-gutter-lg md:p-gutter-xl shadow-sm flex flex-col justify-center gap-gutter-md">
         <span class="inline-flex items-center w-fit px-gutter-md py-gutter-xs rounded-full bg-pastel-peach text-on-pastel-peach font-label text-label-sm" data-design-text-token="label-sm">
-          免費自學 CTF 課程 · 入門 16 堂 + 基礎 56 堂 + Reverse 中階/進階 55 堂
+          免費自學 CTF 課程 · 入門 16 + 基礎 56 + 中階 106 + 進階 86 + 專家 52
         </span>
         <h1 id="hero-title" data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance break-words">
           CTF 自學課程：基礎到專家
@@ -164,11 +164,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </header>
 
         <div class="flex flex-col gap-gutter-sm">
-          <div class="w-full h-3 bg-surface-container-low rounded-full overflow-hidden" role="progressbar" aria-valuenow="3" aria-valuemin="0" aria-valuemax="100" aria-label="課程完成進度 3%">
+          <div class="w-full h-3 bg-surface-container-low rounded-full overflow-hidden" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="課程完成進度 0%">
             <div id="progress-fill" class="h-full bg-primary rounded-full" style="width:0"></div>
           </div>
           <div class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-xs">
-            <span class="font-label text-label-lg text-on-surface tabular-nums" data-design-text-token="label-lg" id="progress-text">已完成 0 / 271 堂課</span>
+            <span class="font-label text-label-lg text-on-surface tabular-nums" data-design-text-token="label-lg" id="progress-text">已完成 0 / 316 堂課</span>
             <span class="font-body text-body-md text-outline" data-design-text-token="body-md">登入後自動同步</span>
           </div>
         </div>
@@ -205,7 +205,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <a href="tracks/intermediate.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-pastel-mint rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-shadow duration-state-change min-h-[140px]">
           <header class="flex items-center justify-between gap-gutter-xs">
             <h3 class="font-headline text-headline-md text-on-pastel-mint shrink-0" data-design-text-token="headline-md">中階</h3>
-            <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface text-on-pastel-mint font-label text-label-sm tabular-nums shrink-0" data-design-text-token="label-sm">107 堂</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface text-on-pastel-mint font-label text-label-sm tabular-nums shrink-0" data-design-text-token="label-sm">106 堂</span>
           </header>
           <p class="font-body text-body-md text-on-pastel-mint text-pretty" data-design-text-token="body-md">六大類中階完整講義。</p>
         </a>
@@ -358,7 +358,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
 <script type="module" src="assets/js/progress.js?v=20261226a"></script>
 <script>
-(function(){var total=271;function u(){var d=0;try{var c=JSON.parse(localStorage.getItem("ctf-course-progress")||"{}");d=Object.values(c).filter(Boolean).length;}catch(e){}if(d>total)d=total;var p=Math.round(d/total*100);document.getElementById("progress-pct").textContent=p+"%";document.getElementById("progress-fill").style.width=p+"%";document.getElementById("progress-text").textContent="已完成 "+d+" / "+total+" 堂課";}u();setInterval(u,1000);})();
+(function(){var total=316;function u(){var d=0;try{var c=JSON.parse(localStorage.getItem("ctf-course-progress")||"{}");d=Object.values(c).filter(Boolean).length;}catch(e){}if(d>total)d=total;var p=Math.round(d/total*100);document.getElementById("progress-pct").textContent=p+"%";document.getElementById("progress-fill").style.width=p+"%";document.getElementById("progress-text").textContent="已完成 "+d+" / "+total+" 堂課";}u();setInterval(u,1000);})();
 </script>
 <script>
 (function(){var ta=document.getElementById("otw-notes"),st=document.getElementById("otw-status");if(!ta)return;

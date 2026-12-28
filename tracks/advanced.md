@@ -3,20 +3,23 @@ layout: track
 title: "進階階段"
 ---
 
-進階階段共 86 課。中階讀完，進底層與真漏洞利用。
-
-## 會學到什麼
-
-照課程地圖順序讀，讀完做作業勾選完成。
+進階套程度對照 picoCTF Hard、OSED / OSEE。中階同類別讀完再來，這一階段開始碰作業系統底層、韌體與真正的漏洞利用。
 
 <details class="unit-group track-group">
-<summary><span>課程地圖</span><span class="course-group-meta">86 課</span></summary>
-<ul><li>六大類：Reverse、Web、Pwn、Crypto、Forensics、Misc</li></ul></details>
+<summary><span>課程地圖</span><span class="course-group-meta">6 項</span></summary>
+<ul>
+<li><strong>Reverse：已完成</strong>，<a href="../advanced/reverse-r2.html">R201-R221 共 21 課</a>，主題含 kernel/driver、韌體與 IoT、反作弊與 DRM、VMProtect 深入、其他平台、漏洞挖掘與連網驗證實戰拆解。</li>
+<li>Web（W2xx，規劃中）：瀏覽器漏洞概念、HTTP 走私、快取投毒、供應鏈攻擊。</li>
+<li>Pwn（P2xx，規劃中）：heap 漏洞全套、kernel pwn、瀏覽器 JIT 漏洞概念。</li>
+<li>Crypto（C2xx，規劃中）：格攻擊、側信道、零知識證明概念。</li>
+<li>Forensics（F2xx，規劃中）：進階記憶體鑑識、反鑑識對策、雲端鑑識。</li>
+<li>Misc（M2xx，規劃中）：硬體雜題、無線電與 SDR 概念。</li>
+</ul></details>
 
-## 怎麼開始
+## 先修
 
-從全部課程第一課開始，照順序讀下去。
+先把中階同類別讀完。Reverse 路線就是基礎 Lesson 30-36 → 中階 R101-R134 → 進階 R201 起，不要跳級，底層概念缺一塊後面會整段看不懂。
 
-<details class="unit-group track-group">
-<summary><span>全部課程</span><span class="course-group-meta">86 課</span></summary>
-<ul><li><a href="reverse.html">Reverse</a></li><li><a href="web.html">Web</a></li><li><a href="pwn.html">Pwn</a></li><li><a href="crypto.html">Crypto</a></li><li><a href="forensics.html">Forensics</a></li><li><a href="misc.html">Misc</a></li></ul></details>
+---
+
+[回課程目錄](../index.html) | [課程結構](../STRUCTURE.html)
